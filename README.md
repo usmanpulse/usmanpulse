@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./usman_abbas_github_banner.svg" alt="Usman Abbas — GIS and Geospatial Modeling" width="100%">
+  <img src="./banner.svg" alt="Usman Abbas — GIS and Geospatial Modeling" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Usman Abbas 👋</h1>
