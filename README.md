@@ -1,157 +1,108 @@
 <p align="center">
-  <img src="./banner.svg" alt="Usman Abbas — GIS and Geospatial Modeling" width="100%">
+  <img src="./profile-banner.svg" alt="Usman Abbas — GIS, Remote Sensing and Geospatial Modeling" width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Usman Abbas 👋</h1>
-
-<h3 align="center">GIS Professional | Geospatial Modeling | Remote Sensing</h3>
+<h1 align="center">Usman Abbas</h1>
+<p align="center">
+  <strong>GIS Professional · Geospatial Modeling · Remote Sensing</strong><br>
+  Assistant Director Geospatial Modeling · Lahore, Pakistan
+</p>
 
 <p align="center">
-  <a href="mailto:Usmanspsc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-2E8B57?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
-  <img src="https://img.shields.io/badge/Experience-6%2B%20Years-0F766E?style=for-the-badge" alt="6+ years experience">
+  <a href="#profile">Profile</a> ·
+  <a href="#experience--education">Experience &amp; Education</a> ·
+  <a href="#software--tools">Software &amp; Tools</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#contact">Contact</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## Profile
 
-I am a GIS and Geospatial Modeling professional with **6+ years of experience** in Geographic Information Systems, Remote Sensing, spatial analysis and geospatial data management.
+GIS professional with 6+ years of experience in geospatial analysis, remote sensing, spatial data management and geospatial modeling. Focused on turning satellite, drone and field-collected data into reliable spatial information for environmental management, forestry, land administration, urban planning and infrastructure development.
 
-I currently work as an **Assistant Director Geospatial Modeling** with experience supporting forestry, wildlife and fisheries management through geospatial technologies, field data acquisition, drone mapping and LiDAR-based workflows.
+Areas of work include multispectral drone mapping, LiDAR data processing, satellite-derived environmental mapping, cadastral and land-use mapping, spatial data quality control, and Python-based geospatial analysis.
 
-My professional work has also covered urban land systems, infrastructure planning, environmental monitoring, cadastral mapping, land-use surveys, and water and sanitation networks.
+## Experience & Education
 
-I enjoy turning complex spatial data into reliable maps, analytical outputs and practical information that supports planning, monitoring and decision-making.
+| Category | Role / Qualification | Organization / Institution | Period | Focus & Keywords |
+|---|---|---|---|---|
+| Experience | **Assistant Director Geospatial Modeling** | Forestry, Wildlife & Fisheries Department, Punjab | Mar 2025 – Present | Geospatial modeling · Technical leadership · Multispectral drone surveys · LiDAR · Elevation & land-cover models · GIS standards · Data quality |
+| Experience | **GIS Analyst** | Punjab Urban Land Systems Enhancement (PULSE) | Aug 2024 – Feb 2025 | Spatial data lifecycle · Mauza/land-record imagery · Scanning & mosaicking · Georeferencing · Ground-truthing · Urban land-use analysis · Decision-support maps |
+| Experience | **GIS Research Associate** | The Urban Unit | Mar 2022 – Aug 2024 | Google Earth Engine · Environmental indices (SO₂, NO₂, CO, Aerosol) · 200 Cities infrastructure mapping · Water & sanitation · Cadastral mapping · Land-use surveys · Flood assessment · Survey-team coordination · QC |
+| Experience | **RS & GIS Associate** | Bit Bricks | Jan 2021 – Feb 2022 | GIS data processing · Map production · Data cleaning · Digitization support |
+| Experience | **Monitoring Officer** | Centre for Strategic Research, Evaluation & Development | Aug 2017 – Dec 2019 | Mobile field surveys · WSSP/WASA data collection · Multi-city survey coordination · Vector data updates · Spatial quality control · Land-acquisition surveys |
+| Education | **M.Phil. Space Science** | Department of Space Science, University of the Punjab, Lahore | 2023 – 2025 | Space science · Earth observation · Remote sensing |
+| Education | **M.Sc. Space Science** | Department of Space Science, University of the Punjab, Lahore | 2014 – 2016 | Space science · Satellite applications |
 
-- 🌍 Based in Lahore, Pakistan
-- 🛰️ Interested in Remote Sensing, Earth Observation and geospatial modeling
-- 🚁 Experienced in drone mapping and LiDAR data workflows
-- 🌱 Worked on environmental, forestry, land-use and infrastructure-related GIS assignments
-- 🧭 Focused on spatial analysis, data quality and practical geospatial solutions
+## Software & Tools
 
-## 🧰 Technical Skills
+The badges below link to the tools and platforms used in geospatial workflows.
 
 ### GIS & Mapping
+
 <p>
-  <img src="https://img.shields.io/badge/ArcGIS-2C7A3F?style=flat&logo=esri&logoColor=white" alt="ArcGIS">
-  <img src="https://img.shields.io/badge/QGIS-589632?style=flat&logo=qgis&logoColor=white" alt="QGIS">
-  <img src="https://img.shields.io/badge/ArcGIS%20Pro-2C7A3F?style=flat&logo=esri&logoColor=white" alt="ArcGIS Pro">
-  <img src="https://img.shields.io/badge/ArcGIS%20Online-0079C1?style=flat&logo=esri&logoColor=white" alt="ArcGIS Online">
+  <a href="https://www.esri.com/en-us/arcgis/about-arcgis/overview"><img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-2C7A4B?style=for-the-badge&logo=esri&logoColor=white"></a>
+  <a href="https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview"><img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS_Pro-176B87?style=for-the-badge&logo=esri&logoColor=white"></a>
+  <a href="https://www.qgis.org/"><img alt="QGIS" src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white"></a>
+  <a href="https://www.arcgis.com/"><img alt="ArcGIS Online" src="https://img.shields.io/badge/ArcGIS_Online-2878A8?style=for-the-badge&logo=esri&logoColor=white"></a>
 </p>
 
 ### Remote Sensing & Earth Observation
+
 <p>
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat&logo=googleearth&logoColor=white" alt="Google Earth Engine">
-  <img src="https://img.shields.io/badge/ERDAS%20Imagine-466B3A?style=flat" alt="ERDAS Imagine">
-  <img src="https://img.shields.io/badge/ESA%20SNAP-1769AA?style=flat" alt="SNAP">
-  <img src="https://img.shields.io/badge/Drone%20Mapping-34495E?style=flat" alt="Drone Mapping">
-  <img src="https://img.shields.io/badge/LiDAR%20Processing-6A5ACD?style=flat" alt="LiDAR">
+  <a href="https://earthengine.google.com/"><img alt="Google Earth Engine" src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white"></a>
+  <a href="https://www.erdas.com/"><img alt="ERDAS Imagine" src="https://img.shields.io/badge/ERDAS_Imagine-2878A8?style=for-the-badge"></a>
+  <a href="https://step.esa.int/main/toolboxes/snap/"><img alt="ESA SNAP" src="https://img.shields.io/badge/ESA_SNAP-164B70?style=for-the-badge&logo=esa&logoColor=white"></a>
+  <a href="https://www.esa.int/Applications/Observing_the_Earth"><img alt="Earth Observation" src="https://img.shields.io/badge/Earth_Observation-2389A8?style=for-the-badge"></a>
 </p>
 
 ### Programming & Data
+
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white" alt="MATLAB">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL">
+  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
+  <a href="https://www.mathworks.com/products/matlab.html"><img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge&logo=mathworks&logoColor=white"></a>
+  <a href="https://www.postgresql.org/"><img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"></a>
 </p>
 
 ### Geospatial Workflows
-- Spatial analysis and geospatial modeling
-- Remote sensing image processing
-- Satellite data acquisition and analysis
-- Drone and multispectral mapping workflows
-- LiDAR data processing
-- Georeferencing, mosaicking and digitization
-- Cadastral mapping and land-use mapping
-- Infrastructure asset mapping
-- Topology validation and spatial quality control
-- Field data collection and survey coordination
 
-## 💼 Professional Experience
+<p align="center">
+  <img alt="Spatial Analysis" src="https://img.shields.io/badge/Spatial_Analysis-2D7898?style=flat-square">
+  <img alt="Drone Mapping" src="https://img.shields.io/badge/Drone_Mapping-2D7898?style=flat-square">
+  <img alt="LiDAR" src="https://img.shields.io/badge/LiDAR-2D7898?style=flat-square">
+  <img alt="Cartography" src="https://img.shields.io/badge/Cartography-2D7898?style=flat-square">
+  <img alt="Georeferencing" src="https://img.shields.io/badge/Georeferencing-2D7898?style=flat-square">
+  <img alt="Cadastral Mapping" src="https://img.shields.io/badge/Cadastral_Mapping-2D7898?style=flat-square">
+  <img alt="Data QC" src="https://img.shields.io/badge/Spatial_Data_QC-2D7898?style=flat-square">
+</p>
 
-| Position | Organization / Project | Period |
-|---|---|---|
-| **Assistant Director Geospatial Modeling** | Forestry, Wildlife & Fisheries Department, Punjab | Mar 2025 – Present |
-| **GIS Analyst** | Punjab Urban Land Systems Enhancement (PULSE) | Aug 2024 – Feb 2025 |
-| **GIS Research Associate** | The Urban Unit | Mar 2022 – Aug 2024 |
-| **RS & GIS Associate** | Bit Bricks | Jan 2021 – Feb 2022 |
-| **Monitoring Officer** | Centre for Strategic Research, Evaluation & Development | Aug 2017 – Dec 2019 |
+## Projects
 
-## 🗺️ Selected Project Experience
+| Project | Overview | Tools | Repository / Demo |
+|---|---|---|---|
+| **Balochistan School Analysis by Python** | Python-based exploration and spatial analysis of school data in Balochistan, including data preparation, analysis and visual outputs. | Python · GeoPandas · Folium | [GitHub Repository](https://github.com/usmanspsc/Balochistan-School-Analysis-by-Python) · [Live Demo](https://usmanspsc.github.io/Balochistan-School-Analysis-by-Python/) |
 
-The following are areas of project work from my professional experience. They describe work undertaken in organizational and departmental roles, not necessarily independent public GitHub repositories.
+<!-- Add future projects as new rows using the same four-column structure. -->
 
-### 🌳 Forestry & Geospatial Modeling
-- Supported geospatial modeling initiatives for departmental conservation and management objectives.
-- Worked with drone mapping, multispectral imagery and LiDAR technology.
-- Contributed to elevation and land-cover modeling workflows.
-- Developed GIS data standardization and quality-control practices.
+## Current Interests
 
-### 🏙️ Urban Land Systems & Cadastral Mapping
-- Contributed to the Punjab Urban Land Systems Enhancement (PULSE) Project.
-- Processed scanned Mausavi imagery through mosaicking and georeferencing.
-- Supported urban land-record mapping and spatial data preparation.
-- Produced GIS visualizations for urban planning and land-use assessment.
+- Geospatial automation and reproducible Python workflows
+- Satellite image analysis and Google Earth Engine
+- Drone-based mapping, multispectral imagery and LiDAR
+- Environmental monitoring, forestry and land-cover assessment
+- Interactive maps and decision-focused geospatial applications
 
-### 🌍 Environmental Remote Sensing
-- Generated environmental maps for SO₂, NO₂, CO and Aerosol Index.
-- Downloaded and processed satellite data using Google Earth Engine.
-- Worked on remote sensing outputs for environmental assessment.
+## Contact
 
-### 🚰 Infrastructure & Water/Sanitation Mapping
-- Supported infrastructure mapping for water, sewerage, roads and parks.
-- Coordinated field survey activities and spatial data collection.
-- Prepared infrastructure condition maps for regional planning.
+<p>
+  <a href="mailto:Usmanspsc@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Usmanspsc%40gmail.com-1B6F91?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/usmanspsc"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-usmanspsc-183D56?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-### 🧭 Land Use & Flood Survey Mapping
-- Contributed to land-use survey and master-planning activities in Gujranwala.
-- Worked on cadastral mapping and digitization.
-- Supported flood-related field surveys and house-damage assessment mapping in District Dera Ghazi Khan.
-
-## 🎓 Education
-
-| Qualification | Institution | Year |
-|---|---|---|
-| **M.Phil. Space Science** | University of the Punjab, Lahore | 2023 – 2025 |
-| **M.Sc. Space Science** | University of the Punjab, Lahore | 2014 – 2016 |
-| **B.Sc. (Mathematics & Physics)** | Government College Township, Lahore | 2011 – 2014 |
-
-## 🚀 Areas of Interest
-
-- Geospatial modeling and spatial decision support
-- Satellite remote sensing and Earth observation
-- Google Earth Engine applications
-- Drone photogrammetry and LiDAR
-- Forestry and environmental monitoring
-- Urban planning and land administration
-- GIS automation and Python-based geospatial workflows
-- Web GIS and interactive mapping
-
-## 📌 Portfolio Projects
-
-I am organizing my GitHub portfolio around practical geospatial applications and reproducible workflows.
-
-As projects are published, they will be added here with a short description, screenshots, tools used and links to live demos or source code.
-
-| Portfolio area | Planned focus |
-|---|---|
-| Remote Sensing | Satellite imagery processing and environmental indicators |
-| Google Earth Engine | Earth observation analysis and mapping workflows |
-| GIS Automation | Python tools for spatial data processing and quality control |
-| Web GIS | Interactive maps and geospatial data visualization |
-| Drone & LiDAR | Elevation, terrain and land-cover workflows |
-
-## 📫 Contact
-
-- **Email:** [Usmanspsc@gmail.com](mailto:Usmanspsc@gmail.com)
-- **Location:** Lahore, Pakistan
-- **GitHub:** [github.com/](https://github.com/)
+**Location:** Lahore, Pakistan
 
 ---
 
-<p align="center">
-  <i>Turning geospatial data into meaningful insights.</i>
-</p>
+<p align="center"><i>Turning geospatial data into meaningful insights.</i></p>
