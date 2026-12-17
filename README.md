@@ -26,15 +26,16 @@ Areas of work include multispectral drone mapping, LiDAR data processing, satell
 
 ## Experience & Education
 
-| Category | Role / Qualification | Organization / Institution | Period | Focus & Keywords |
-|---|---|---|---|---|
-| Experience | **Assistant Director Geospatial Modeling** | Forestry, Wildlife & Fisheries Department, Punjab | Mar 2025 – Present | Geospatial modeling · Technical leadership · Multispectral drone surveys · LiDAR · Elevation & land-cover models · GIS standards · Data quality |
-| Experience | **GIS Analyst** | Punjab Urban Land Systems Enhancement (PULSE) | Aug 2024 – Feb 2025 | Spatial data lifecycle · Mauza/land-record imagery · Scanning & mosaicking · Georeferencing · Ground-truthing · Urban land-use analysis · Decision-support maps |
-| Experience | **GIS Research Associate** | The Urban Unit | Mar 2022 – Aug 2024 | Google Earth Engine · Environmental indices (SO₂, NO₂, CO, Aerosol) · 200 Cities infrastructure mapping · Water & sanitation · Cadastral mapping · Land-use surveys · Flood assessment · Survey-team coordination · QC |
-| Experience | **RS & GIS Associate** | Bit Bricks | Jan 2021 – Feb 2022 | GIS data processing · Map production · Data cleaning · Digitization support |
-| Experience | **Monitoring Officer** | Centre for Strategic Research, Evaluation & Development | Aug 2017 – Dec 2019 | Mobile field surveys · WSSP/WASA data collection · Multi-city survey coordination · Vector data updates · Spatial quality control · Land-acquisition surveys |
-| Education | **M.Phil. Space Science** | Department of Space Science, University of the Punjab, Lahore | 2023 – 2025 | Space science · Earth observation · Remote sensing |
-| Education | **M.Sc. Space Science** | Department of Space Science, University of the Punjab, Lahore | 2014 – 2016 | Space science · Satellite applications |
+| **Period** | **Experience / qualification** |
+|---|---|
+| Mar 2025 – Present | **Assistant Director Geospatial Modeling**<br>Forestry, Wildlife & Fisheries Department, Punjab, Pakistan<br>Geospatial modeling · Technical leadership · Multispectral drone surveys · LiDAR processing · Elevation and land-cover modeling · GIS standards · Spatial data quality assurance. |
+| Aug 2024 – Feb 2025 | **GIS Analyst**<br>Punjab Urban Land Systems Enhancement (PULSE), Pakistan<br>Spatial data lifecycle management · Mauza/land-record imagery · Scanning and mosaicking · Georeferencing · Ground-truthing · Urban land-use analysis · Decision-support mapping. |
+| Mar 2022 – Aug 2024 | **GIS Research Associate**<br>The Urban Unit, Pakistan<br>Google Earth Engine · Environmental indices (SO₂, NO₂, CO and Aerosol Index) · 200 Cities infrastructure mapping · Water and sanitation planning · Cadastral mapping · Land-use surveys · Flood assessment · Survey-team coordination · Quality control. |
+| Jan 2021 – Feb 2022 | **RS & GIS Associate**<br>Bit Bricks<br>GIS data processing · Map production · Data cleaning · Digitization support. |
+| Aug 2017 – Dec 2019 | **Monitoring Officer**<br>Centre for Strategic Research, Evaluation & Development<br>Mobile field surveys · WSSP/WASA data collection · Multi-city survey coordination · Vector data updates · Spatial quality control · Land-acquisition surveys. |
+| 2023 – 2025 | **M.Phil. Space Science**<br>Department of Space Science, University of the Punjab, Lahore<br>Space science · Earth observation · Remote sensing. |
+| 2014 – 2016 | **M.Sc. Space Science**<br>Department of Space Science, University of the Punjab, Lahore<br>Space science · Satellite applications. |
+| 2011 – 2014 | **B.Sc. (Mathematics A, Mathematics B and Physics)**<br>Government College Township, Lahore. |
 
 ## Software & Tools
 
@@ -85,6 +86,20 @@ The badges below link to the tools and platforms used in geospatial workflows.
 | **Balochistan School Analysis by Python** | Python-based exploration and spatial analysis of school data in Balochistan, including data preparation, analysis and visual outputs. | Python · GeoPandas · Folium | [GitHub Repository](https://github.com/usmanspsc/Balochistan-School-Analysis-by-Python) · [Live Demo](https://usmanspsc.github.io/Balochistan-School-Analysis-by-Python/) |
 
 <!-- Add future projects as new rows using the same four-column structure. -->
+
+## Learning & Professional Development
+
+Continuously developing skills at the intersection of GIS, Web GIS, Remote Sensing, programming and Artificial Intelligence. Current learning interests include:
+
+- **Web GIS & Web Mapping:** HTML, CSS, JavaScript, Leaflet, MapLibre GL JS, OpenLayers and interactive web map development.
+- **Geospatial Databases:** PostgreSQL, PostGIS, spatial SQL, database design and publishing spatial data through web services.
+- **GeoAI & Machine Learning:** Applying AI/ML concepts to satellite image classification, land-use/land-cover mapping, object detection and spatial prediction.
+- **Deep Learning for Remote Sensing:** Exploring computer vision workflows, image segmentation and change detection using satellite and drone imagery.
+- **Cloud & Open-Source GIS:** Google Earth Engine, cloud-based geospatial workflows, QGIS and open geospatial tools.
+- **Geospatial Automation:** Python, GeoPandas, Rasterio, GDAL, APIs and reproducible spatial-data processing.
+- **3D & Advanced Mapping:** 3D GIS, terrain modeling, LiDAR-derived products and digital elevation models.
+
+These are learning and development areas, not a claim of professional proficiency in every listed technology.
 
 ## Current Interests
 
